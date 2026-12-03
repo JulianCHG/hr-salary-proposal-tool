@@ -1,0 +1,8 @@
+requirement,must_have,weight,level_needed_1_to_5,candidate_a_level_1_to_5
+HR operations experience (3+ years),Y,0.2,4,4
+Payroll and statutory compliance,Y,0.2,4,3
+Excel and HR reporting,N,0.15,4,5
+HR systems / HRIS data upkeep,N,0.1,3,3
+Employee relations and policies,N,0.15,3,3
+Recruitment and onboarding,N,0.1,3,2
+Communication in English (written and spoken),Y,0.1,4,4

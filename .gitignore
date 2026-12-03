@@ -1,0 +1,18 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office lock / temp files
+~$*
+*.tmp
+
+# Secrets and tokens - never commit
+.env
+.env.*
+*.token
+*token*.txt
+*secret*
+*.pem
+*.key
+credentials*.json
