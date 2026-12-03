@@ -2,6 +2,8 @@
 
 An Excel tool that turns an interview into a salary proposal: it scores how well a candidate fits the job description, suggests an offer inside a market range, compares it with the candidate's current package, and lays everything out on one page for approval.
 
+> **Data notice:** All names, IDs, pay figures and company details in this repo are fictional sample data created for this demo. No real employee, candidate or company data is included. The tool was rebuilt from scratch to show the method, in line with data-protection practice (e.g. PDPA).
+
 > **Sample only.** Everything in this repository is invented: the company (Harbour Plant Pte Ltd), the candidate (Candidate A), the job requirements, the market ranges and every pay figure. Amounts are in sample currency units.
 
 ## Problem
